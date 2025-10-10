@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 
-DATA_PATH = "/Users/krushi2005/Documents/ml-project/data/insurance.xlsx"
+DATA_PATH = "insurance.xlsx"
 MODEL_DIR = os.path.join("backend", "model_data")
 os.makedirs(MODEL_DIR, exist_ok=True)
 
